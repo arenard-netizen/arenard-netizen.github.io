@@ -1,1 +1,113 @@
-<h1>test</h1>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Votre Nom, portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --fond: #fffaf6;
+    --encre: #43264a;
+    --peche: #ffd3a5;
+    --corail: #ff9a8b;
+    --rose: #f3a6c0;
+    --lavande: #c3b1e1;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: Jost, Arial, sans-serif; font-weight: 300; background: var(--fond); color: var(--encre); line-height: 1.7; }
+  .cadre { width: min(1040px, 88%); margin: 0 auto; }
+  h1, h2, h3 { font-weight: 200; line-height: 1.15; }
+  a { color: inherit; }
+  a:focus-visible { outline: 2px solid var(--encre); outline-offset: 4px; }
+
+  .ciel { background: linear-gradient(to bottom, var(--fond) 0%, var(--peche) 40%, var(--corail) 66%, var(--rose) 82%, var(--lavande) 100%); }
+  header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; padding: 1.75rem 0; }
+  .logo { font-size: 1.25rem; letter-spacing: .04em; text-decoration: none; }
+  nav a { margin-right: 1.5rem; text-decoration: none; }
+  nav a:last-child { margin-right: 0; }
+  nav a:hover { text-decoration: underline; text-underline-offset: 6px; }
+
+  .accueil { padding: 6rem 0 9rem; text-align: center; }
+  h1 { font-size: clamp(2.6rem, 7vw, 5.5rem); max-width: 14ch; margin: 0 auto; }
+  .accueil p { max-width: 32rem; font-size: 1.15rem; margin: 2rem auto; }
+  .bouton { display: inline-block; border: 1px solid var(--encre); padding: .75rem 2rem; border-radius: 999px; text-decoration: none; }
+  .bouton:hover { background: var(--encre); color: var(--fond); }
+
+  h2 { font-size: 2.4rem; margin-bottom: 2.5rem; }
+  .projets { padding: 6rem 0 3rem; }
+  .projet { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; margin-bottom: 4rem; }
+  .visuel { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 4px; display: grid; place-items: center; background: linear-gradient(160deg, var(--peche), var(--corail)); }
+  .projet:nth-of-type(even) .visuel { background: linear-gradient(160deg, var(--rose), var(--lavande)); }
+  .projet h3 { font-size: 1.9rem; margin-bottom: .75rem; }
+
+  .apropos { padding: 4rem 0 6rem; border-top: 1px solid var(--corail); }
+  .apropos p { max-width: 40rem; }
+  footer { background: linear-gradient(to bottom, var(--fond), var(--peche)); padding: 5rem 0; text-align: center; }
+
+  @media (max-width: 700px) {
+    .projet { grid-template-columns: 1fr; gap: 1.25rem; }
+    .accueil { padding: 3rem 0 6rem; }
+  }
+</style>
+</head>
+<body>
+
+<div class="ciel">
+<header class="cadre">
+  <a class="logo" href="#">Votre Nom</a>
+  <nav>
+    <a href="#projets">Projets</a>
+    <a href="#apropos">À propos</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+  <section class="accueil cadre">
+    <h1>Je conçois des sites web clairs et utiles.</h1>
+    <p>Bonjour, je suis Votre Nom. Je crée des pages en HTML et CSS, simples à parcourir sur ordinateur comme sur mobile.</p>
+    <a class="bouton" href="#projets">Voir mes projets</a>
+  </section>
+</div>
+
+<main>
+  <section class="projets" id="projets">
+    <div class="cadre">
+      <h2>Mes projets</h2>
+
+      <article class="projet">
+        <!-- Remplacer par : <img class="visuel" src="images/karr-oriant.jpg" alt="Accueil du site Karr Oriant"> -->
+        <div class="visuel">Capture d’écran</div>
+        <div>
+          <h3>Karr Oriant</h3>
+          <p>Site web d’une entreprise de location de voitures à Lorient, réalisé en HTML et CSS.</p>
+        </div>
+      </article>
+
+      <article class="projet">
+        <div class="visuel">Capture d’écran</div>
+        <div>
+          <h3>Deuxième projet</h3>
+          <p>Décrivez en deux phrases le besoin et ce que vous avez réalisé.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="apropos cadre" id="apropos">
+    <h2>À propos</h2>
+    <p>Présentez ici votre parcours, votre formation, vos compétences et ce que vous recherchez (stage, alternance, emploi, missions).</p>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="cadre">
+    <h2>Travaillons ensemble</h2>
+    <p>Écrivez-moi à <a href="mailto:prenom.nom@exemple.fr">prenom.nom@exemple.fr</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
